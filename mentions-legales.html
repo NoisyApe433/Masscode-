@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mentions Légales | Masscode+</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg-primary:#0a0a0a;--bg-secondary:#111;--bg-card:#161616;
+  --text-primary:#fff;--text-secondary:#888;--text-muted:#555;
+  --border-color:rgba(255,255,255,.06);--border-hover:rgba(255,255,255,.12);
+  --blue:#3b82f6;--blue-dim:rgba(59,130,246,.15);--blue-glow:rgba(59,130,246,.25)
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg-primary);color:var(--text-primary);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 60px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(20px);background:rgba(10,10,10,.8);border-bottom:1px solid var(--border-color);transition:all .4s ease}
+.navbar.scrolled{padding:14px 60px;background:rgba(10,10,10,.95)}
+.nav-logo{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;letter-spacing:-.5px;color:var(--text-primary);text-decoration:none}
+.nav-logo span{color:var(--blue);font-weight:400}
+.nav-links{display:flex;gap:40px;list-style:none;align-items:center}
+.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:.85rem;font-weight:400;letter-spacing:.5px;text-transform:uppercase;transition:color .3s ease;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--blue);transition:width .3s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--text-primary)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{padding:10px 24px!important;border:1px solid var(--blue)!important;border-radius:6px;color:var(--blue)!important}
+.nav-cta:hover{background:var(--blue)!important;color:#fff!important}
+.nav-cta::after{display:none!important}
+.mobile-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.mobile-toggle span{width:24px;height:2px;background:var(--text-primary);transition:.3s}
+
+section{padding:120px 60px;position:relative}
+.section-header{max-width:700px;margin:0 auto 60px;text-align:center}
+.section-header h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.2rem,4.5vw,3.5rem);font-weight:700;letter-spacing:-1.5px;line-height:1.1;margin-bottom:20px}
+
+.legal-container{max-width:900px;margin:0 auto}
+.legal-section{margin-bottom:60px}
+.legal-section h2{font-family:'Space Grotesk',sans-serif;font-size:1.8rem;margin-bottom:20px;color:var(--text-primary)}
+.legal-section h3{font-family:'Space Grotesk',sans-serif;font-size:1.2rem;margin-top:30px;margin-bottom:16px;color:var(--blue)}
+.legal-section p,.legal-section li{color:var(--text-secondary);margin-bottom:16px;font-weight:300;line-height:1.8;font-size:0.95rem}
+.legal-section ul{margin-left:20px;margin-bottom:20px}
+.legal-section li{margin-bottom:12px}
+.legal-section strong{color:var(--text-primary)}
+
+footer{padding:80px 60px 40px;background:var(--bg-primary);border-top:1px solid var(--border-color)}
+.footer-top{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:80px;padding-bottom:60px;border-bottom:1px solid var(--border-color)}
+.footer-brand h3{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:16px}
+.footer-brand p{color:var(--text-secondary);font-size:.9rem;font-weight:300;max-width:320px}
+.footer-links-group{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.footer-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--text-muted);margin-bottom:20px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:12px}
+.footer-col a{color:var(--text-secondary);text-decoration:none;font-size:.9rem;transition:color .3s}
+.footer-col a:hover{color:var(--blue)}
+.footer-bottom{max-width:1280px;margin:0 auto;padding-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--text-muted)}
+.footer-socials{display:flex;gap:20px}
+.footer-socials a{color:var(--text-muted);text-decoration:none;transition:color .3s}
+.footer-socials a:hover{color:var(--blue)}
+
+@media(max-width:900px){
+.navbar{padding:16px 24px}
+.nav-links{position:fixed;top:64px;left:0;right:0;flex-direction:column;background:rgba(10,10,10,.98);padding:30px;gap:24px;transform:translateY(-120%);transition:transform .4s}
+.nav-links.active{transform:translateY(0)}
+.mobile-toggle{display:flex}
+section{padding:60px 24px}
+.footer-top{grid-template-columns:1fr;gap:40px}
+.footer-links-group{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:16px}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+<a href="index.html" class="nav-logo">Masscode<span>+</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="programme.html">Programme</a></li>
+<li><a href="equipements.html">Équipements</a></li>
+<li><a href="offre.html">Offre</a></li>
+<li><a href="offre.html" class="nav-cta">Rejoindre</a></li>
+</ul>
+<div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<section style="padding-top:160px">
+<div class="section-header">
+<h1>Mentions Légales</h1>
+</div>
+
+<div class="legal-container">
+
+<div class="legal-section">
+<h2>1. Informations Légales</h2>
+
+<h3>Éditeur</h3>
+<p>
+<strong>Masscode+</strong><br>
+Email : contact@masscode.plus<br>
+Plateforme de formation en musculation et entraînement physique<br>
+</p>
+
+<h3>Hébergement</h3>
+<p>
+La formation est hébergée sur la plateforme <strong>Skool</strong>. Pour toute question concernant l'accès ou le contenu, veuillez consulter les conditions d'utilisation de Skool.
+</p>
+
+<h3>Responsable du contenu</h3>
+<p>Le responsable de la publication du site est la personne physique ou morale propriétaire de Masscode+.</p>
+</div>
+
+<div class="legal-section">
+<h2>2. Propriété Intellectuelle</h2>
+
+<p>Tout le contenu du site (textes, images, vidéos, programmes d'entraînement) est la propriété exclusive de Masscode+. Aucune reproduction, distribution ou transmission n'est autorisée sans autorisation écrite préalable.</p>
+
+<p>Les logos, marques et noms commerciaux utilisés sur ce site sont des marques déposées ou non déposées. Leur utilisation est strictement interdite sans autorisation.</p>
+</div>
+
+<div class="legal-section">
+<h2>3. Limitations de Responsabilité</h2>
+
+<h3>Santé et Sécurité</h3>
+<p>
+<strong>Disclaimer :</strong> Les programmes d'entraînement proposés par Masscode+ ne remplacent pas l'avis d'un professionnel de santé. Avant de commencer tout programme d'exercice, consultez un médecin ou un professionnel qualifié.
+</p>
+
+<p>Masscode+ ne peut être tenu responsable :</p>
+<ul>
+<li>Des blessures ou dommages corporels résultant de l'utilisation du programme</li>
+<li>Des conditions médicales pré-existantes aggravées par l'entraînement</li>
+<li>Des résultats non obtenus suite à la non-respect du programme</li>
+</ul>
+
+<h3>Garanties</h3>
+<p>Les résultats individuels varient selon l'âge, le sexe, la génétique, l'alimentation et la discipline. Aucun résultat n'est garanti. Les témoignages présentés sur le site sont des exemples et ne constituent pas une promesse.</p>
+</div>
+
+<div class="legal-section">
+<h2>4. Accès au Site</h2>
+
+<p>Masscode+ s'efforce de maintenir le site accessible en permanence. Cependant, il ne garantit pas une disponibilité sans interruption. Masscode+ décline toute responsabilité en cas :</p>
+<ul>
+<li>D'interruption de service</li>
+<li>De ralentissements ou dysfonctionnements techniques</li>
+<li>De perte d'accès ou de données</li>
+</ul>
+</div>
+
+<div class="legal-section">
+<h2>5. Lois et Juridiction</h2>
+
+<p>Ce site est soumis à la loi française. Tout litige découlant de l'utilisation du site sera traité selon les lois applicables en France.</p>
+</div>
+
+<div class="legal-section">
+<h2>6. Signalements</h2>
+
+<p>Pour signaler un contenu illégal, une violation de droits d'auteur ou tout autre problème, contactez : <strong>contact@masscode.plus</strong></p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="footer-top">
+<div class="footer-brand">
+<h3>Masscode<span style="color:var(--blue);font-weight:400;">+</span></h3>
+<p>Built, not given. Le programme de transformation pour ceux qui veulent enfin passer à l'action.</p>
+</div>
+<div class="footer-links-group">
+<div class="footer-col"><h4>Navigation</h4><ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="equipements.html">Équipements</a></li>
+<li><a href="offre.html">Offre</a></li></ul></div>
+<div class="footer-col"><h4>Légal</h4><ul>
+<li><a href="mentions-legales.html">Mentions légales</a></li>
+<li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+<li><a href="confidentialite.html">Politique de confidentialité</a></li></ul></div>
+<div class="footer-col"><h4>Contact</h4><ul>
+<li><a href="mailto:contact@masscode.plus">contact@masscode.plus</a></li>
+<li><a href="#">Hébergé sur Skool</a></li></ul></div>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2025 Masscode+. Tous droits réservés.</p>
+<div class="footer-socials"><a href="#">IG</a><a href="#">TK</a><a href="#">X</a></div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50)});
+document.getElementById('mobileToggle').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('active')});
+</script>
+</body>
+</html>

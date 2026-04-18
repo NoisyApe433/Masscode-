@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de Confidentialité | Masscode+</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg-primary:#0a0a0a;--bg-secondary:#111;--bg-card:#161616;
+  --text-primary:#fff;--text-secondary:#888;--text-muted:#555;
+  --border-color:rgba(255,255,255,.06);--border-hover:rgba(255,255,255,.12);
+  --blue:#3b82f6;--blue-dim:rgba(59,130,246,.15);--blue-glow:rgba(59,130,246,.25)
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg-primary);color:var(--text-primary);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 60px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(20px);background:rgba(10,10,10,.8);border-bottom:1px solid var(--border-color);transition:all .4s ease}
+.navbar.scrolled{padding:14px 60px;background:rgba(10,10,10,.95)}
+.nav-logo{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;letter-spacing:-.5px;color:var(--text-primary);text-decoration:none}
+.nav-logo span{color:var(--blue);font-weight:400}
+.nav-links{display:flex;gap:40px;list-style:none;align-items:center}
+.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:.85rem;font-weight:400;letter-spacing:.5px;text-transform:uppercase;transition:color .3s ease;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--blue);transition:width .3s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--text-primary)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{padding:10px 24px!important;border:1px solid var(--blue)!important;border-radius:6px;color:var(--blue)!important}
+.nav-cta:hover{background:var(--blue)!important;color:#fff!important}
+.nav-cta::after{display:none!important}
+.mobile-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.mobile-toggle span{width:24px;height:2px;background:var(--text-primary);transition:.3s}
+
+section{padding:120px 60px;position:relative}
+.section-header{max-width:700px;margin:0 auto 60px;text-align:center}
+.section-header h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.2rem,4.5vw,3.5rem);font-weight:700;letter-spacing:-1.5px;line-height:1.1;margin-bottom:20px}
+
+.legal-container{max-width:900px;margin:0 auto}
+.legal-section{margin-bottom:60px}
+.legal-section h2{font-family:'Space Grotesk',sans-serif;font-size:1.8rem;margin-bottom:20px;color:var(--text-primary)}
+.legal-section h3{font-family:'Space Grotesk',sans-serif;font-size:1.2rem;margin-top:30px;margin-bottom:16px;color:var(--blue)}
+.legal-section p,.legal-section li{color:var(--text-secondary);margin-bottom:16px;font-weight:300;line-height:1.8;font-size:0.95rem}
+.legal-section ul{margin-left:20px;margin-bottom:20px}
+.legal-section li{margin-bottom:12px}
+.legal-section strong{color:var(--text-primary)}
+
+footer{padding:80px 60px 40px;background:var(--bg-primary);border-top:1px solid var(--border-color)}
+.footer-top{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:80px;padding-bottom:60px;border-bottom:1px solid var(--border-color)}
+.footer-brand h3{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:16px}
+.footer-brand p{color:var(--text-secondary);font-size:.9rem;font-weight:300;max-width:320px}
+.footer-links-group{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.footer-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--text-muted);margin-bottom:20px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:12px}
+.footer-col a{color:var(--text-secondary);text-decoration:none;font-size:.9rem;transition:color .3s}
+.footer-col a:hover{color:var(--blue)}
+.footer-bottom{max-width:1280px;margin:0 auto;padding-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--text-muted)}
+.footer-socials{display:flex;gap:20px}
+.footer-socials a{color:var(--text-muted);text-decoration:none;transition:color .3s}
+.footer-socials a:hover{color:var(--blue)}
+
+@media(max-width:900px){
+.navbar{padding:16px 24px}
+.nav-links{position:fixed;top:64px;left:0;right:0;flex-direction:column;background:rgba(10,10,10,.98);padding:30px;gap:24px;transform:translateY(-120%);transition:transform .4s}
+.nav-links.active{transform:translateY(0)}
+.mobile-toggle{display:flex}
+section{padding:60px 24px}
+.footer-top{grid-template-columns:1fr;gap:40px}
+.footer-links-group{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:16px}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+<a href="index.html" class="nav-logo">Masscode<span>+</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="programme.html">Programme</a></li>
+<li><a href="equipements.html">Équipements</a></li>
+<li><a href="offre.html">Offre</a></li>
+<li><a href="offre.html" class="nav-cta">Rejoindre</a></li>
+</ul>
+<div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<section style="padding-top:160px">
+<div class="section-header">
+<h1>Politique de Confidentialité</h1>
+</div>
+
+<div class="legal-container">
+
+<div class="legal-section">
+<h2>1. Introduction</h2>
+
+<p>Masscode+ attache une grande importance à votre vie privée. Cette politique explique comment nous gérons vos données (ou plutôt, comment nous ne les gérons pas).</p>
+
+<p><strong>Version courte :</strong> Nous ne collectons aucune donnée personnelle sur ce site.</p>
+</div>
+
+<div class="legal-section">
+<h2>2. Données Collectées</h2>
+
+<h3>Ce que nous NE collectons PAS</h3>
+<ul>
+<li>Pas de formulaires de contact</li>
+<li>Pas d'inscription sur le site</li>
+<li>Pas de cookies de suivi</li>
+<li>Pas d'adresses email collectées</li>
+<li>Pas de données analytiques personnelles</li>
+</ul>
+
+<h3>Accès à la Formation (Skool)</h3>
+<p>Lorsque vous accédez à la formation sur <strong>Skool</strong>, vous êtes soumis à la politique de confidentialité de Skool. Masscode+ n'a aucun accès à vos données personnelles sur cette plateforme.</p>
+
+<p>Consultez les conditions de Skool pour plus d'informations : <strong>https://www.skool.com</strong></p>
+</div>
+
+<div class="legal-section">
+<h2>3. Traceurs et Cookies</h2>
+
+<p>Ce site n'utilise aucun cookie de suivi. Si des cookies sont présents, ils sont uniquement techniques et ne collectent aucune donnée personnelle.</p>
+</div>
+
+<div class="legal-section">
+<h2>4. Hébergement et Serveurs</h2>
+
+<p>Les serveurs qui hébergent ce site peuvent enregistrer :</p>
+<ul>
+<li>Votre adresse IP (pour des raisons de sécurité et de maintenance)</li>
+<li>Votre navigateur et appareil (données anonymes)</li>
+<li>Les pages consultées (données anonymes)</li>
+</ul>
+
+<p>Ces informations ne sont <strong>jamais</strong> utilisées à des fins commerciales ou de marketing.</p>
+</div>
+
+<div class="legal-section">
+<h2>5. RGPD et Vos Droits</h2>
+
+<p>Puisque nous ne collectons aucune donnée personnelle sur ce site, le RGPD s'applique uniquement si vous accédez à la formation sur Skool. Dans ce cas, veuillez consulter la politique de Skool.</p>
+
+<p>Si vous souhaitez exercer un droit (accès, suppression, etc.), contactez : <strong>contact@masscode.plus</strong></p>
+</div>
+
+<div class="legal-section">
+<h2>6. Contact</h2>
+
+<p>Pour toute question concernant cette politique ou vos données, contactez-nous :</p>
+<p><strong>Email :</strong> contact@masscode.plus</p>
+
+<p>Nous répondrons dans les meilleurs délais.</p>
+</div>
+
+<div class="legal-section">
+<h2>7. Modifications de la Politique</h2>
+
+<p>Cette politique peut être modifiée à tout moment. Les modifications seront communiquées sur cette page. Votre utilisation continue du site implique votre acceptation des nouvelles conditions.</p>
+
+<p><em>Dernière mise à jour : janvier 2025</em></p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="footer-top">
+<div class="footer-brand">
+<h3>Masscode<span style="color:var(--blue);font-weight:400;">+</span></h3>
+<p>Built, not given. Le programme de transformation pour ceux qui veulent enfin passer à l'action.</p>
+</div>
+<div class="footer-links-group">
+<div class="footer-col"><h4>Navigation</h4><ul>
+<li><a href="index.html">Accueil</a></li>

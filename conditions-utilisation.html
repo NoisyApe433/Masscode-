@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conditions d'Utilisation | Masscode+</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg-primary:#0a0a0a;--bg-secondary:#111;--bg-card:#161616;
+  --text-primary:#fff;--text-secondary:#888;--text-muted:#555;
+  --border-color:rgba(255,255,255,.06);--border-hover:rgba(255,255,255,.12);
+  --blue:#3b82f6;--blue-dim:rgba(59,130,246,.15);--blue-glow:rgba(59,130,246,.25)
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg-primary);color:var(--text-primary);overflow-x:hidden;line-height:1.6}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:#333;border-radius:3px}
+
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:20px 60px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(20px);background:rgba(10,10,10,.8);border-bottom:1px solid var(--border-color);transition:all .4s ease}
+.navbar.scrolled{padding:14px 60px;background:rgba(10,10,10,.95)}
+.nav-logo{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;letter-spacing:-.5px;color:var(--text-primary);text-decoration:none}
+.nav-logo span{color:var(--blue);font-weight:400}
+.nav-links{display:flex;gap:40px;list-style:none;align-items:center}
+.nav-links a{color:var(--text-secondary);text-decoration:none;font-size:.85rem;font-weight:400;letter-spacing:.5px;text-transform:uppercase;transition:color .3s ease;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--blue);transition:width .3s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--text-primary)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{padding:10px 24px!important;border:1px solid var(--blue)!important;border-radius:6px;color:var(--blue)!important}
+.nav-cta:hover{background:var(--blue)!important;color:#fff!important}
+.nav-cta::after{display:none!important}
+.mobile-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.mobile-toggle span{width:24px;height:2px;background:var(--text-primary);transition:.3s}
+
+section{padding:120px 60px;position:relative}
+.section-header{max-width:700px;margin:0 auto 60px;text-align:center}
+.section-header h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.2rem,4.5vw,3.5rem);font-weight:700;letter-spacing:-1.5px;line-height:1.1;margin-bottom:20px}
+
+.legal-container{max-width:900px;margin:0 auto}
+.legal-section{margin-bottom:60px}
+.legal-section h2{font-family:'Space Grotesk',sans-serif;font-size:1.8rem;margin-bottom:20px;color:var(--text-primary)}
+.legal-section h3{font-family:'Space Grotesk',sans-serif;font-size:1.2rem;margin-top:30px;margin-bottom:16px;color:var(--blue)}
+.legal-section p,.legal-section li{color:var(--text-secondary);margin-bottom:16px;font-weight:300;line-height:1.8;font-size:0.95rem}
+.legal-section ul{margin-left:20px;margin-bottom:20px}
+.legal-section li{margin-bottom:12px}
+.legal-section strong{color:var(--text-primary)}
+
+footer{padding:80px 60px 40px;background:var(--bg-primary);border-top:1px solid var(--border-color)}
+.footer-top{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 2fr;gap:80px;padding-bottom:60px;border-bottom:1px solid var(--border-color)}
+.footer-brand h3{font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:16px}
+.footer-brand p{color:var(--text-secondary);font-size:.9rem;font-weight:300;max-width:320px}
+.footer-links-group{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.footer-col h4{font-size:.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--text-muted);margin-bottom:20px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:12px}
+.footer-col a{color:var(--text-secondary);text-decoration:none;font-size:.9rem;transition:color .3s}
+.footer-col a:hover{color:var(--blue)}
+.footer-bottom{max-width:1280px;margin:0 auto;padding-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--text-muted)}
+.footer-socials{display:flex;gap:20px}
+.footer-socials a{color:var(--text-muted);text-decoration:none;transition:color .3s}
+.footer-socials a:hover{color:var(--blue)}
+
+@media(max-width:900px){
+.navbar{padding:16px 24px}
+.nav-links{position:fixed;top:64px;left:0;right:0;flex-direction:column;background:rgba(10,10,10,.98);padding:30px;gap:24px;transform:translateY(-120%);transition:transform .4s}
+.nav-links.active{transform:translateY(0)}
+.mobile-toggle{display:flex}
+section{padding:60px 24px}
+.footer-top{grid-template-columns:1fr;gap:40px}
+.footer-links-group{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:16px}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+<a href="index.html" class="nav-logo">Masscode<span>+</span></a>
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="programme.html">Programme</a></li>
+<li><a href="equipements.html">Équipements</a></li>
+<li><a href="offre.html">Offre</a></li>
+<li><a href="offre.html" class="nav-cta">Rejoindre</a></li>
+</ul>
+<div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+</nav>
+
+<section style="padding-top:160px">
+<div class="section-header">
+<h1>Conditions d'Utilisation</h1>
+</div>
+
+<div class="legal-container">
+
+<div class="legal-section">
+<h2>1. Objet et Acceptation</h2>
+
+<p>Les présentes conditions d'utilisation régissent l'accès et l'utilisation du site Masscode+ et de ses services. En accédant au site ou en utilisant le programme de formation, vous acceptez sans réserve l'intégralité de ces conditions.</p>
+
+<p>Si vous n'acceptez pas ces conditions, veuillez cesser l'utilisation du site immédiatement.</p>
+</div>
+
+<div class="legal-section">
+<h2>2. Accès et Utilisation du Site</h2>
+
+<h3>Conditions d'accès</h3>
+<ul>
+<li>Vous devez avoir au moins 18 ans pour accéder au site et à la formation</li>
+<li>Vous êtes responsable de maintenir la confidentialité de vos identifiants d'accès</li>
+<li>Vous acceptez que Masscode+ puisse suspendre votre accès en cas de violation des présentes conditions</li>
+</ul>
+
+<h3>Usages interdits</h3>
+<p>Il est interdit de :</p>
+<ul>
+<li>Partager votre accès ou vos identifiants avec d'autres personnes</li>
+<li>Reproduire, copier ou redistribuer le contenu du programme</li>
+<li>Utiliser le site à des fins commerciales ou publicitaires</li>
+<li>Harceler ou menacer d'autres utilisateurs</li>
+<li>Transmettre un contenu illégal, offensant ou diffamatoire</li>
+</ul>
+</div>
+
+<div class="legal-section">
+<h2>3. Responsabilité Médicale</h2>
+
+<p><strong>IMPORTANT :</strong> Le programme Masscode+ est un guide d'entraînement basé sur l'expérience et les bonnes pratiques. Il n'est pas un substitut à une consultation médicale.</p>
+
+<p>Avant de commencer le programme :</p>
+<ul>
+<li>Consultez un médecin, notamment si vous avez des conditions médicales pré-existantes</li>
+<li>Informez-vous auprès d'un professionnel du fitness qualifié</li>
+<li>Arrêtez immédiatement en cas de douleur anormale ou de malaise</li>
+</ul>
+
+<p>Masscode+ décline toute responsabilité en cas de blessure, maladie ou décès résultant de l'utilisation du programme.</p>
+</div>
+
+<div class="legal-section">
+<h2>4. Propriété du Contenu</h2>
+
+<p>Tout le contenu fourni (vidéos, programmes, plans, articles) reste la propriété de Masscode+. L'accès au programme vous donne le droit d'utiliser personnellement ce contenu, pas de le reproduire ou le revendre.</p>
+
+<p>Toute violation des droits d'auteur entraînera une action légale.</p>
+</div>
+
+<div class="legal-section">
+<h2>5. Limitations de Responsabilité</h2>
+
+<p>Masscode+ n'est pas responsable de :</p>
+<ul>
+<li>Les résultats non obtenus (individuels et variables)</li>
+<li>Les blessures ou problèmes de santé découlant de l'utilisation du programme</li>
+<li>Les interruptions de service ou accès limité au site</li>
+<li>Les dommages indirects ou consécutifs à l'utilisation ou à l'impossibilité d'utiliser le service</li>
+</ul>
+</div>
+
+<div class="legal-section">
+<h2>6. Modification des Conditions</h2>
+
+<p>Masscode+ se réserve le droit de modifier ces conditions à tout moment. Les modifications seront communiquées sur le site. L'utilisation continue après modification implique l'acceptation des nouvelles conditions.</p>
+</div>
+
+<div class="legal-section">
+<h2>7. Résiliation</h2>
+
+<p>Masscode+ peut résilier votre accès sans préavis si vous violez ces conditions. Vous pouvez également cesser d'utiliser le service à tout moment.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="footer-top">
+<div class="footer-brand">
+<h3>Masscode<span style="color:var(--blue);font-weight:400;">+</span></h3>
+<p>Built, not given. Le programme de transformation pour ceux qui veulent enfin passer à l'action.</p>
+</div>
+<div class="footer-links-group">
+<div class="footer-col"><h4>Navigation</h4><ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="equipements.html">Équipements</a></li>
+<li><a href="offre.html">Offre</a></li></ul></div>
+<div class="footer-col"><h4>Légal</h4><ul>
+<li><a href="mentions-legales.html">Mentions légales</a></li>
+<li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+<li><a href="confidentialite.html">Politique de confidentialité</a></li></ul></div>
+<div class="footer-col"><h4>Contact</h4><ul>
+<li><a href="mailto:contact@masscode.plus">contact@masscode.plus</a></li>
+<li><a href="#">Hébergé sur Skool</a></li></ul></div>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2025 Masscode+. Tous droits réservés.</p>
+<div class="footer-socials"><a href="#">IG</a><a href="#">TK</a><a href="#">X</a></div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>50)});
+document.getElementById('mobileToggle').addEventListener('click',()=>{document.getElementById('navLinks').classList.toggle('active')});
+</script>
+</body>
+</html>
